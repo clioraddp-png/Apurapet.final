@@ -1,0 +1,11 @@
+{
+  "title": "ApuraPet",
+  "description": "Una plataforma para conectar a personas con mascotas en adopción, facilitando la búsqueda de un hogar responsable para cada animal.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
